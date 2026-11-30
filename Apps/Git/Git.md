@@ -11,7 +11,7 @@ https://github.com/Timbo74/
 ```
 ## Setup
 ```powershell
-git config --global user.email "coombes74.tc@gmail.com"
+git config --global user.email "tim@timbo74.com"
 git config --global user.name "Tim Coombes"
 ```
 ### .GITIGNORE files
