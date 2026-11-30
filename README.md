@@ -24,6 +24,11 @@ Recommended only, these settings are not tracked in GitHub.
 
 ## GitHub
 https://github.com/Timbo74/AKOMT
+### Setup GIT
+```bash
+git config --global user.email "tim@timbo74.com"
+git config --global user.name "Tim Coombes"
+```
 ### Clone Repository into current folder
 ```powershell
 git clone git@github.com:Timbo74/AKOMT.git
