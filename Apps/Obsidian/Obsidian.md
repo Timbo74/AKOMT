@@ -1,8 +1,6 @@
-# Obsidian 
-
 - https://obsidian.md/
 - https://obsidian.md/help/
-## Configuration
+# Configuration
 Linux - app settings
 ```
 ~.config/obsidian
@@ -31,7 +29,7 @@ d----           5/11/2026 10:21 AM                plugins
 -a---           9/11/2026  9:27 AM            420 hotkeys.json
 -a---           9/11/2026  9:27 AM           6654 workspace.json
 ```
-## Keyboard Shortcuts
+# Keyboard Shortcuts
 
 | Action               | Windows / Linux    |
 | -------------------- | ------------------ |
@@ -52,9 +50,12 @@ d----           5/11/2026 10:21 AM                plugins
 | **Navigate Forward** | Ctrl + Alt + Right |
 |                      |                    |
 #Hotkeys 
-## Notes 
+# Git 
+## Android
+Reference: https://www.reddit.com/r/ObsidianMD/comments/1ryuroe/best_way_to_sync_obsidian_on_android_with_git/
+Use GitSync app.
 
-### Git .gitignore 
+## .gitignore 
 
 ```
 # Ignore internal workspace configurations (avoids constant merge conflicts)
@@ -68,8 +69,8 @@ d----           5/11/2026 10:21 AM                plugins
 .DS_Store
 Thumbs.db
 ```
-
-## See Also
+#GIT
+# See Also
 [[Markdown]]
-## Tags
+
 #Languages/Markdown
