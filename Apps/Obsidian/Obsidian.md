@@ -52,9 +52,15 @@ d----           5/11/2026 10:21 AM                plugins
 #Hotkeys 
 # Git 
 ## Android
-Reference: https://www.reddit.com/r/ObsidianMD/comments/1ryuroe/best_way_to_sync_obsidian_on_android_with_git/
-Use GitSync app.
-
+Reference: 
+- https://www.reddit.com/r/ObsidianMD/comments/1ryuroe/best_way_to_sync_obsidian_on_android_with_git/
+- https://medium.com/technology-hits/how-to-sync-obsidian-across-all-devices-using-git-automatically-and-for-free-dd3c76e7447b?sk=b92c06dc8f2710d9ef7ee13c86a39093
+1. Install **GitSync** app.
+2. Select **Sync Mode**.
+3. Click on Premium Features, do you don't have to purchase them.
+4. Allow Notifications.
+5. Allow File Access.
+6. 
 ## .gitignore 
 
 ```
