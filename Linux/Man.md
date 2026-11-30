@@ -1,6 +1,4 @@
-# Man
-
-## Display Italics
+# Display Italics
 
 Add the following to .bashrc
 ```
