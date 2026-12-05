@@ -60,7 +60,6 @@ Reference:
 3. Click on Premium Features, do you don't have to purchase them.
 4. Allow Notifications.
 5. Allow File Access.
-6. 
 ## .gitignore 
 
 ```
