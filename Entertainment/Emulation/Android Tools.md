@@ -16,3 +16,5 @@ https://www.youtube.com/watch?v=EZ3KD1OhbNE
 - **Azahar ZCCI:** compresses decrypted 3DS games to `.zcci`, which Azahar plays directly.
 - **Xbox XISO:** trims the unused video partition and padding from Redump Xbox `.iso` files for xemu and Hakux.
 - **NSP to NSZ:** compresses Switch `.nsp` packages into `.nsz`, which Switch emulators install directly. Needs your own `prod.keys`.
+# Obtainium
+https://github.com/ImranR98/Obtainium
