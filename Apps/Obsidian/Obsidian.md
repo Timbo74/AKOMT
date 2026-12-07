@@ -1,8 +1,6 @@
-# Obsidian 
-
 - https://obsidian.md/
 - https://obsidian.md/help/
-## Configuration
+# Configuration
 Linux - app settings
 ```
 ~.config/obsidian
@@ -31,7 +29,7 @@ d----           5/11/2026 10:21 AM                plugins
 -a---           9/11/2026  9:27 AM            420 hotkeys.json
 -a---           9/11/2026  9:27 AM           6654 workspace.json
 ```
-## Keyboard Shortcuts
+# Keyboard Shortcuts
 
 | Action               | Windows / Linux    |
 | -------------------- | ------------------ |
@@ -52,9 +50,17 @@ d----           5/11/2026 10:21 AM                plugins
 | **Navigate Forward** | Ctrl + Alt + Right |
 |                      |                    |
 #Hotkeys 
-## Notes 
-
-### Git .gitignore 
+# Git 
+## Android
+Reference: 
+- https://www.reddit.com/r/ObsidianMD/comments/1ryuroe/best_way_to_sync_obsidian_on_android_with_git/
+- https://medium.com/technology-hits/how-to-sync-obsidian-across-all-devices-using-git-automatically-and-for-free-dd3c76e7447b?sk=b92c06dc8f2710d9ef7ee13c86a39093
+1. Install **GitSync** app.
+2. Select **Sync Mode**.
+3. Click on Premium Features, do you don't have to purchase them.
+4. Allow Notifications.
+5. Allow File Access.
+## .gitignore 
 
 ```
 # Ignore internal workspace configurations (avoids constant merge conflicts)
@@ -68,8 +74,8 @@ d----           5/11/2026 10:21 AM                plugins
 .DS_Store
 Thumbs.db
 ```
-
-## See Also
+#GIT
+# See Also
 [[Markdown]]
-## Tags
+
 #Languages/Markdown

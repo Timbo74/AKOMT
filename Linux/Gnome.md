@@ -55,4 +55,11 @@ To keep the tap open, launch your shell and then the command.
 gnome-terminal --tab -- bash -c "<command-goes-here>" 
 ```
 
+# Window Management
+## Minimise and Maximise Buttons
+```bash
+# buttons on the right side of the : will appear on the right side of the window
+gsettings set org.gnome.desktop.wm.preferences button-layout ":minimize,maximize,close"
+```
+
 #Linux/Gnome 
