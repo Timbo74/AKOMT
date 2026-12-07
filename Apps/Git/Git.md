@@ -83,18 +83,40 @@ Clone to current dir
 git clone git@github.com:Timbo74/AKOMT.git
 ```
 
-
-
 ## Commit
 
 ```bash
 git commit
 ```
 
+## Diff
+
+```bash
+git diff commit_id_1 commit_id_2 -- path/to/file
+```
 ## Init
 
 ```bash
 git init
+```
+
+## Log
+
+```bash
+git log -- path/to/file
+
+# Compact history
+git log --oneline -- path/to/file
+
+# alternate version to track filename changes
+git log --follow --oneline -- path/to/file
+```
+Should give results which list the commit id and message. 
+```text
+a84c192 Update production settings
+71b32aa Add timeout configuration
+df4e811 Rename config file
+31c094f Initial configuration
 ```
 
 ## Pull
@@ -107,6 +129,38 @@ git pull
 
 ```bash
 git push
+```
+
+## Restore
+
+```bash
+git restore --source=<commit> -- path/to/file
+```
+
+A full example to find a file, pull it and commit it to the
+```bash
+git log --oneline -- path/to/file
+# note the specific commit-id
+
+# Look at the file to confirm it is the one we want.
+git show <commit-id>:path/to/file
+
+# Pull the file from the remote repository
+git restore --source <commit-id> -- path/to/file
+
+# Commit the restoration
+git add path/to/file
+git commit -m "Commit message"
+
+# Pull/push to the remote repository
+git pull
+git push
+```
+## Show
+
+```bash
+# Show the contents of the file as it exists in that commit.
+git show a84c192:path/to/file
 ```
 
 ## Status
