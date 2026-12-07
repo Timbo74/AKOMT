@@ -1,5 +1,5 @@
 # TL;DR
-```
+```bash
 git add
 git commit
 git pull
