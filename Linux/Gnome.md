@@ -1,3 +1,11 @@
+# Extensions
+Install Extensions, app The Gnome Project version.  Green puzzle piece icon.
+## Dash to Dock 
+
+## Solaar Extension
+
+## Tiling Shell
+
 # Applications
 ## .desktop Files
 
