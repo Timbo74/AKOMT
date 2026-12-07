@@ -10,7 +10,7 @@ git push
 https://github.com/Timbo74/
 ```
 ## Setup
-```powershell
+```bash
 git config --global user.email "tim@timbo74.com"
 git config --global user.name "Tim Coombes"
 ```
@@ -33,7 +33,7 @@ Create repository in GitHub
 
 From the Quick setup section, select SSH and replace ```git@github.com:Timbo74/bob.git``` below with the repository URL.
 
-```powershell
+```bash
 echo "# Repository Title Goes Here" >> README.md
 git init
 git add README.md
