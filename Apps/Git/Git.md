@@ -69,17 +69,23 @@ git add $(find . -type f -maxdepth 1)
 
 On Windows
 ```powershell
-git add
+# Windows: Powershell
+Get-ChildItem -File | ForEach-Object { git add -- $_.FullName }
 ```
 
+```shell
+# Windows: Terminal
+for %f in (*) do git add -- "%f"
+```
 ## Clone
 
 ```bash
 git clone <options> <repo> <dir>
 ```
 
-Clone to current dir
+Examples: 
 ```bash
+# Clone to the current directory
 git clone git@github.com:Timbo74/AKOMT.git
 ```
 
@@ -111,7 +117,9 @@ git log --oneline -- path/to/file
 # alternate version to track filename changes
 git log --follow --oneline -- path/to/file
 ```
+
 Should give results which list the commit id and message. 
+
 ```text
 a84c192 Update production settings
 71b32aa Add timeout configuration
@@ -137,7 +145,9 @@ git push
 git restore --source=<commit> -- path/to/file
 ```
 
-A full example to find a file, pull it and commit it to the
+### Restore Example
+A full example using multiple Git commands to find a file, pull it, commit it and finally push it to the remote repository.
+
 ```bash
 git log --oneline -- path/to/file
 # note the specific commit-id
